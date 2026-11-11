@@ -8,9 +8,9 @@
 <!-- Publication Statistics Cards -->
 <div class="pub-stats-cards">
   <div class="pub-stats-card">
-    <div class="pub-stats-card__number">20</div>
+    <div class="pub-stats-card__number">21</div>
     <div class="pub-stats-card__label">CCF-A &amp; Nature Portfolio</div>
-    <div class="pub-stats-card__sub">3 first author; 4 co-first author; 13 co-author;</div>
+    <div class="pub-stats-card__sub">4 first author; 4 co-first author; 13 co-author;</div>
   </div>
 
   <div class="pub-stats-card">
@@ -139,6 +139,18 @@
 </style>
 
 <!-- Example entries -->
+<div class='paper-box' data-author-role="first" data-domain="AI Virtual Cell">
+  <div class='paper-box-image'>
+    <span class="conference-label">KDD 2027</span>
+    <img src="../images/kdd27/VirtualCeLLM.png" alt="Overview of the VirtualCeLLM benchmark" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <p><strong>VirtualCeLLM: A Comprehensive Benchmark for Large Language Models in Cellular Biology</strong></p>
+    <p><strong><u>Jingbo Zhou</u></strong>, Chang Yu, Zhongqi Wang, Mutian Hong, Zhuoli Ouyang, Jun Xia, Cheng Tan, Zhen Lei, Stan Z. Li</p>
+    <p><em>Benchmark and Dataset Track · Accepted</em></p>
+  </div>
+</div>
+
 <div class='paper-box' data-author-role="coauthor" data-domain="AI Virtual Cell">
   <div class='paper-box-image'>
     <span class="conference-label">Nature Communications</span>
