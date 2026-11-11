@@ -10,13 +10,20 @@
   <div class="pub-stats-card">
     <div class="pub-stats-card__number">21</div>
     <div class="pub-stats-card__label">CCF-A &amp; Nature Portfolio</div>
-    <div class="pub-stats-card__sub">4 first author; 4 co-first author; 13 co-author;</div>
+    <div class="pub-stats-card__roles">
+      <span class="pub-stats-card__role"><strong>4</strong> First author</span>
+      <span class="pub-stats-card__role"><strong>4</strong> Co-first author</span>
+      <span class="pub-stats-card__role"><strong>13</strong> Co-author</span>
+    </div>
   </div>
 
   <div class="pub-stats-card">
     <div class="pub-stats-card__number">5</div>
     <div class="pub-stats-card__label">SCI-Q1/CCF-A WS/CCF-B</div>
-    <div class="pub-stats-card__sub">0 first author; 2 co-first author; 3 co-author;</div>
+    <div class="pub-stats-card__roles">
+      <span class="pub-stats-card__role"><strong>2</strong> Co-first author</span>
+      <span class="pub-stats-card__role"><strong>3</strong> Co-author</span>
+    </div>
   </div>
 
   <div class="pub-stats-card">
@@ -83,6 +90,29 @@
     color: #999;
     margin-top: 0.15rem;
   }
+  .pub-stats-card__roles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-top: 0.45rem;
+  }
+  .pub-stats-card__role {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    padding: 0.18rem 0.45rem;
+    border-radius: 999px;
+    background: #edf1f6;
+    color: #364459;
+    font-size: 0.72rem;
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+  .pub-stats-card__role strong {
+    color: #1b2b40;
+    font-variant-numeric: tabular-nums;
+  }
   .paper-box-image {
   position: relative;
   aspect-ratio: 2 / 1;
@@ -145,9 +175,8 @@
     <img src="../images/kdd27/VirtualCeLLM.png" alt="Overview of the VirtualCeLLM benchmark" width="100%">
   </div>
   <div class='paper-box-text'>
-    <p><strong>VirtualCeLLM: A Comprehensive Benchmark for Large Language Models in Cellular Biology</strong></p>
+    <p><a href="https://jingbo02.github.io/"><strong>VirtualCeLLM: A Comprehensive Benchmark for Large Language Models in Cellular Biology</strong></a></p>
     <p><strong><u>Jingbo Zhou</u></strong>, Chang Yu, Zhongqi Wang, Mutian Hong, Zhuoli Ouyang, Jun Xia, Cheng Tan, Zhen Lei, Stan Z. Li</p>
-    <p><em>Benchmark and Dataset Track · Accepted</em></p>
   </div>
 </div>
 

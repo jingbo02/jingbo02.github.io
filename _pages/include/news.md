@@ -11,7 +11,7 @@
 
 <div style="max-height: 200px; overflow-y: auto;">
 <ul>
-    <li><em>2026.11:</em> ✨✨✨ My first-author paper on LLMs for AIVC, VirtualCeLLM, has been accepted by <strong>KDD 2027 Benchmark and Dataset Track</strong>! <strong>A New Milestone!</strong></li>
+    <li><em>2026.11:</em> ✨✨✨ One first-author paper on LLMs for AIVC, VirtualCeLLM, has been accepted by <strong>KDD 2027 Benchmark and Dataset Track</strong>! <strong>A New Milestone!</strong></li>
     <li><em>2026.10:</em> ✨✨✨ Our paper “Mitigating Imbalance and Distribution Shift in Node Classification via Norm Consistency” has been accepted as a regular paper by <strong>IEEE Transactions on Knowledge and Data Engineering (TKDE)</strong>!</li>
     <li><em>2026.09:</em> ✨✨✨ Our paper “Deep learning coupled with scalable domain-specific structural validation expands RNA virus discovery from metatranscriptomes” has been accepted and published in <strong>Nature Communications</strong>. Congratulations to @Gaoyang Luo!</li>
     <li><em>2026.09:</em> ✨✨✨ Our paper “LoReC: Rethinking Large Language Models for Graph Data Analysis” has been accepted by <strong>NeurIPS 2026</strong>! Congratulations to @Hongyu Zhan!</li>
