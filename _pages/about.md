@@ -18,6 +18,8 @@ redirect_from:
 
 {% include_relative include/project.md %}
 
+{% include_relative include/grants.md %}
+
 {% include_relative include/pub.md %}
 
 {% include_relative include/edu.md %}
