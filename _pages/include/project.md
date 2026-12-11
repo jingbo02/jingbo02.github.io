@@ -1,6 +1,12 @@
-<h1>⚛️ Open Source Projects</h1>
+<h1 id="open-source-projects-title">⚛️ Open Source Projects</h1>
 
 <style>
+  #open-source-projects-title {
+    font-size: 26px;
+  }
+  .project-box .conference-label {
+    font-size: 15px;
+  }
   .rainbow-spotlight {
   display: inline-flex;
   font-weight: 800;
@@ -74,11 +80,32 @@
     transition: background-color 0.2s ease;
   }
   .project-box-text {
+    min-width: 0;
+    overflow-wrap: break-word;
     flex: 1;              /* 占据剩余空间 */
     padding: 1rem;
   }
   .project-box-text p {
     margin: .3rem 0;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  .project-box-text p + p {
+    font-size: 16px;
+  }
+  @media (max-width: 520px) {
+    #open-source-projects-title {
+      font-size: 24px;
+    }
+    .project-box-image {
+      flex-basis: 108px;
+    }
+    .project-box-text {
+      padding: 0.8rem;
+    }
+    .project-box-text p {
+      font-size: 17px;
+    }
   }
 </style>
 

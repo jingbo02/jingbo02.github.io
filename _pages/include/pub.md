@@ -27,7 +27,7 @@
   </div>
 
   <div class="pub-stats-card">
-    <div class="pub-stats-card__number" id="total_cit">90</div>
+    <div class="pub-stats-card__number" id="total_cit">108</div>
     <div class="pub-stats-card__label">Citations</div>
     <div class="pub-stats-card__sub">Google Scholar</div>
   </div>

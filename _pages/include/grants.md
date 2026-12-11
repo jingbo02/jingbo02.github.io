@@ -2,6 +2,9 @@
   <h1 id="research-grants-title">🔬 Research Grants</h1>
 
   <style>
+    .research-grants #research-grants-title {
+      font-size: 26px;
+    }
     .research-grants .grant-box {
       display: flex;
       margin: 1rem 0;
@@ -47,15 +50,16 @@
     }
     .research-grants .grant-program {
       color: #646b74;
-      font-size: 0.85em;
+      font-size: 16px;
     }
     .research-grants .grant-title {
+      font-size: 18px;
       line-height: 1.5;
       overflow-wrap: break-word;
     }
     .research-grants .grant-box-text .grant-period {
       margin-top: 0.9rem;
-      font-size: 0.85em;
+      font-size: 16px;
       font-variant-numeric: tabular-nums;
     }
     .research-grants .grant-period-label {
@@ -64,6 +68,9 @@
       color: #646b74;
     }
     @media (max-width: 520px) {
+      .research-grants #research-grants-title {
+        font-size: 24px;
+      }
       .research-grants .grant-box-image {
         flex-basis: 108px;
         padding: 0.65rem;
@@ -75,7 +82,7 @@
         padding: 0.8rem;
       }
       .research-grants .grant-title {
-        font-size: 0.9em;
+        font-size: 17px;
       }
     }
   </style>
