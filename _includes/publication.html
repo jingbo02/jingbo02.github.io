@@ -1,0 +1,32 @@
+<article class="pub-item" data-author-role="{{ include.role | escape }}" data-domain="{{ include.domain | escape }}">
+  <div class="pub-thumb">
+    <img src="{{ include.image | escape }}" alt="Figure for {{ include.title | strip_html | escape_once }}" loading="lazy">
+  </div>
+  <div class="pub-content">
+    <div class="pub-meta">
+      <span class="badge badge-venue">{{ include.venue | escape }}</span>
+      <span class="badge role-{{ include.role | escape }}">
+        {%- case include.role -%}
+          {%- when 'first' -%}First Author
+          {%- when 'cofirst' -%}Co-first Author
+          {%- else -%}Co-author
+        {%- endcase -%}
+      </span>
+      <span class="badge badge-domain">{{ include.domain | escape }}</span>
+      {% if include.award %}<span class="badge badge-award">🔥 {{ include.award | escape }}</span>{% endif %}
+    </div>
+    <h3 class="pub-heading">
+      {% if include.url %}
+      <a class="pub-title" href="{{ include.url | escape }}" target="_blank" rel="noopener">{{ include.title }}</a>
+      {% else %}
+      <span class="pub-title">{{ include.title }}</span>
+      {% endif %}
+    </h3>
+    <p class="pub-authors">{{ include.authors }}</p>
+    {% if include.url %}
+    <div class="pub-links">
+      <a class="pub-action" href="{{ include.url | escape }}" target="_blank" rel="noopener">Paper ↗</a>
+    </div>
+    {% endif %}
+  </div>
+</article>

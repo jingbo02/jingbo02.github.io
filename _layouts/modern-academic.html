@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | strip | escape }}">
+  {% include seo.html %}
+  <link rel="icon" href="images/favicon-32x32.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/modern-academic.css">
+  <script defer src="assets/js/modern-academic.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <nav class="nav-links" aria-label="Primary navigation">
+      {% for link in site.data.navigation.main %}
+      <a href="{{ link.url | escape }}">{{ link.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <aside class="sidebar">
+    <div class="avatar-wrap">
+      <img src="{{ site.author.avatar | escape }}" alt="{{ site.author.name | escape }}">
+    </div>
+    <h1 class="profile-name">{{ site.author.name | escape }}</h1>
+    <div class="profile-cn">周靖博</div>
+    <div class="profile-role">
+      <strong>Ph.D. Student @ CAIRI</strong>
+      Westlake University<br>Zhejiang University
+    </div>
+    <ul class="contact-list">
+      <li class="loc"><span class="c-icon" aria-hidden="true">📍</span> {{ site.author.location | escape }}</li>
+      <li><a href="mailto:{{ site.author.email | escape }}"><span class="c-icon" aria-hidden="true">✉️</span> Email</a></li>
+      <li><a href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener"><span class="c-icon" aria-hidden="true">🎓</span> Google Scholar</a></li>
+      <li><a href="https://github.com/{{ site.author.github | escape }}" target="_blank" rel="noopener"><span class="c-icon" aria-hidden="true">💻</span> GitHub (@{{ site.author.github | escape }})</a></li>
+      <li><a href="images/wechat.jpg" target="_blank" rel="noopener"><span class="c-icon" aria-hidden="true">💬</span> WeChat</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-col">
+    {{ content }}
+    {% if page.show_visitor_map %}
+    <div id="clustr_globe_container" style="width: min(300px, 100%); margin: auto;">
+      <script type="text/javascript" id="clstr_globe" src="https://clustrmaps.com/globe.js?d=LVRpiHPJ9EccKrDygKWKGugARtYro9yYdqJPLypNKYE"></script>
+    </div>
+    {% endif %}
+    <footer class="footer">
+      © {{ site.time | date: "%Y" }} {{ site.author.name | escape }} · CAIRI, Westlake University &amp; Zhejiang University
+    </footer>
+  </main>
+</div>
+{% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+{% include fetch_google_scholar_stats.html %}
+</body>
+</html>

@@ -1,0 +1,5 @@
+<li class="news-item" data-cat="{{ include.category | escape }}">
+  <time class="news-date" datetime="{{ include.date | replace: '.', '-' }}">{{ include.date }}</time>
+  <span class="news-icon" aria-hidden="true">{{ include.icon }}</span>
+  <div class="news-body">{{ include.text }}</div>
+</li>

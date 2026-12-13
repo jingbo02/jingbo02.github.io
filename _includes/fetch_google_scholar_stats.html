@@ -1,23 +1,27 @@
 <script>
-    $(document).ready(function () {
-        {% if site.google_scholar_stats_use_cdn %}
-        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
-        {% else %}
-        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
-        {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var totalCitation = Number(data['citedby']);
-            var totalCitationEl = document.getElementById('total_cit');
-            // An older Scholar snapshot should not overwrite the displayed count.
-            if (totalCitationEl && Number.isFinite(totalCitation) && totalCitation > Number(totalCitationEl.textContent)) {
-                totalCitationEl.textContent = totalCitation;
-            }
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
-            });
+  (() => {
+    {% if site.google_scholar_stats_use_cdn %}
+    const base = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@';
+    {% else %}
+    const base = 'https://raw.githubusercontent.com/{{ site.repository }}/';
+    {% endif %}
+    fetch(base + 'google-scholar-stats/gs_data.json')
+      .then(response => {
+        if (!response.ok) throw new Error('Scholar data unavailable');
+        return response.json();
+      })
+      .then(data => {
+        const total = document.getElementById('total_cit');
+        const citations = Number(data.citedby);
+        // Cached snapshots can lag behind the value recorded on the page.
+        if (total && Number.isFinite(citations) && citations > Number(total.textContent)) {
+          total.textContent = citations;
+        }
+        document.querySelectorAll('.show_paper_citations').forEach(element => {
+          const paper = data.publications?.[element.getAttribute('data')];
+          if (paper) element.textContent = '| Citations: ' + paper.num_citations;
         });
-    })
+      })
+      .catch(() => { /* Keep the static counts when Scholar data is offline. */ });
+  })();
 </script>

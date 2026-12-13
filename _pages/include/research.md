@@ -1,43 +1,6 @@
-<!-- # 🔎 Research Interests
-
-**"Man is the measure of all things"**
-
-a) Foundation Model
-
-- Agentic System
-- Graph Foundation Model
-
-b) AI for Science
-
-- Computational Biochemistry
-- Artificial Intelligence Virtual Cell  -->
-
-
-<!-- # 🔎 Research Interests
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-**"Man is the measure of all things"**
-
-a) Foundation Model
-
-- Agentic System
-- Graph Foundation Model
-
-b) AI for Science
-
-- Computational Biochemistry
-- Artificial Intelligence Virtual Cell
-
-</td>
-<td width="45%" valign="top">
-  <img src="../images/image.png" width="100%">
-</td>
-</tr>
-</table> -->
-
-# 🔎 Research Framework
-
-![image](../images/image.png)
+<section id="framework" class="section-card">
+  <h2 id="-research-framework" class="section-title">
+    <span class="section-title-left">🔎 Research Framework</span>
+  </h2>
+  <img class="framework-img" src="images/image.png" alt="Research Framework Diagram">
+</section>
